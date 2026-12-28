@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Phpolar\CsrfProtection\Http;
 
 use DateTimeImmutable;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as ResponseCode;
 use Phpolar\CsrfProtection\CsrfToken;
 use Phpolar\CsrfProtection\Storage\AbstractTokenStorage;
 use Phpolar\CsrfProtection\Tests\DataProviders\CsrfCheckDataProvider;
