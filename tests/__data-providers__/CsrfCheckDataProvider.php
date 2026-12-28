@@ -6,8 +6,8 @@ namespace Phpolar\CsrfProtection\Tests\DataProviders;
 
 use Generator;
 use DateTimeImmutable;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as ResponseCode;
 use Phpolar\CsrfProtection\CsrfToken;
+use Phpolar\CsrfProtection\Http\ResponseCode;
 use Phpolar\CsrfProtection\Tests\Stubs\MemoryTokenStorageStub;
 use Phpolar\HttpMessageTestUtils\RequestStub;
 use Phpolar\HttpMessageTestUtils\ResponseFactoryStub;

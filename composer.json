@@ -13,7 +13,6 @@
     "require": {
         "php": ">=8.3",
         "ext-mbstring": "*",
-        "php-common-enums/http-response-code": "^1.0.0",
         "php-contrib/response-filter": "^2.0",
         "psr/http-message": "^2.0",
         "psr/http-server-handler": "^1.0",

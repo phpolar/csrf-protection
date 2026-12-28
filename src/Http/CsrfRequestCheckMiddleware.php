@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Phpolar\CsrfProtection\Http;
 
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as ResponseCode;
 use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Server\MiddlewareInterface;
